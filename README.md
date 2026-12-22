@@ -25,4 +25,4 @@ You need [Node.js](https://nodejs.org) 18 or newer.
 
 It works by reminding Claude, so now and then Claude may forget. If you need a firm stop before any change, use plan mode.
 
-Everything runs on your computer. Test it with `npm test`. MIT license.
+Tested on Windows only so far. Everything runs on your computer. Test it with `npm test`. MIT license.
