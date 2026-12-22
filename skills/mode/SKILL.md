@@ -1,5 +1,5 @@
 ---
-name: heads-up
+name: mode
 description: Changes how heads-up works - tell (say the plan, then start), wait (say the plan, then wait for a yes) or off. Use when the user says "wait for my OK before you start", "stop telling me the plan", "turn heads-up on/off", or asks what heads-up is doing.
 argument-hint: "[tell | wait | off]"
 ---

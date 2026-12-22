@@ -19,9 +19,9 @@ You need [Node.js](https://nodejs.org) 18 or newer.
 
 | Type | What happens |
 |---|---|
-| `/heads-up:heads-up tell` | says the plan, then starts (this is the default) |
-| `/heads-up:heads-up wait` | says the plan, then waits for your yes |
-| `/heads-up:heads-up off` | nothing |
+| `/heads-up:mode tell` | says the plan, then starts (this is the default) |
+| `/heads-up:mode wait` | says the plan, then waits for your yes |
+| `/heads-up:mode off` | nothing |
 
 It works by reminding Claude, so now and then Claude may forget. If you need a firm stop before any change, use plan mode.
 
