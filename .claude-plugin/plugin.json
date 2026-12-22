@@ -1,0 +1,10 @@
+{
+  "name": "heads-up",
+  "version": "1.0.0",
+  "description": "Claude tells you what it is about to do, in a sentence or two, before it starts any task.",
+  "author": { "name": "temupo" },
+  "homepage": "https://github.com/temupo/heads-up",
+  "repository": "https://github.com/temupo/heads-up",
+  "license": "MIT",
+  "keywords": ["plan", "hooks", "transparency", "beginner"]
+}

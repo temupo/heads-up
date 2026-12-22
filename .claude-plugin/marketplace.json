@@ -1,0 +1,14 @@
+{
+  "name": "heads-up",
+  "owner": {
+    "name": "temupo"
+  },
+  "description": "Claude tells you what it is about to do, in a sentence or two, before it starts any task.",
+  "plugins": [
+    {
+      "name": "heads-up",
+      "source": "./",
+      "description": "Claude tells you what it is about to do, in a sentence or two, before it starts any task."
+    }
+  ]
+}
